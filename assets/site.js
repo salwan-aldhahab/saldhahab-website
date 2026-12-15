@@ -1,3 +1,5 @@
+// saldhahab.com — shared behaviour for every page.
+
 // Footer year
 const yearEl = document.getElementById("year");
 if (yearEl) {
@@ -13,7 +15,7 @@ const navLinks = Array.from(document.querySelectorAll(".nav a"));
 const sections = navLinks
   .map((link) => {
     // Only same-page anchors resolve to a section; cross-page links
-    // (e.g. "../index.html#home" on project pages) are skipped so
+    // (e.g. "../about/" on project pages) are skipped so
     // querySelector never receives an invalid selector.
     const href = link.getAttribute("href") || "";
     return href.startsWith("#") ? document.querySelector(href) : null;
@@ -69,7 +71,7 @@ function updateToTop() {
 }
 
 // ── Auto-hide the project-page header on scroll down ─────────
-// (shared by the home page and project pages)
+// (every page shares the same sticky .page-header)
 const pageHeader = document.querySelector(".page-header");
 let lastScrollY = window.scrollY;
 function updateHeader() {
@@ -78,7 +80,6 @@ function updateHeader() {
   const goingDown = y > lastScrollY;
   // Hide once past the header; reveal when scrolling up or near the top.
   pageHeader.classList.toggle("page-header--hidden", goingDown && y > 140);
-  pageHeader.classList.toggle("page-header--scrolled", y > 10);
   lastScrollY = y;
 }
 
@@ -103,13 +104,13 @@ window.addEventListener("resize", updateProgress, { passive: true });
 // Only wire this up when motion is welcome; otherwise everything
 // stays visible (no .reveal class is ever added).
 if (!prefersReducedMotion && "IntersectionObserver" in window) {
-  const cards = Array.from(document.querySelectorAll(".card--project"));
+  const cards = Array.from(document.querySelectorAll(".work-card"));
   cards.forEach((card, i) => {
     card.style.transitionDelay = `${Math.min(i, 6) * 70}ms`;
   });
 
   const revealTargets = [
-    ...document.querySelectorAll("#about, #contact"),
+    ...document.querySelectorAll("#about, #process, #contact"),
     ...document.querySelectorAll("#projects .section__header"),
     ...cards,
   ];
@@ -140,4 +141,3 @@ if (!prefersReducedMotion && "IntersectionObserver" in window) {
 highlightNav();
 updateProgress();
 updateToTop();
-updateHeader();
