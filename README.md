@@ -1,12 +1,12 @@
-# aldhahab.me
+# saldhahab.com
 
 Two websites served from one domain with GitHub Pages.
 
 | URL | Folder | What it is |
 |---|---|---|
-| `aldhahab.me` | `/` (`index.html`) | Landing page: choose Portfolio or Services |
-| `aldhahab.me/portfolio` | `portfolio/` | Personal engineering portfolio and project write-ups |
-| `aldhahab.me/services` | `services/` | Digital, AI, IT, hardware & automotive electronics services |
+| `saldhahab.com` | `/` (`index.html`) | Landing page: choose Portfolio or Services |
+| `saldhahab.com/portfolio` | `portfolio/` | Personal engineering portfolio and project write-ups |
+| `saldhahab.com/services` | `services/` | Digital, AI, IT, hardware & automotive electronics services |
 
 ## Structure
 
@@ -28,7 +28,7 @@ Two websites served from one domain with GitHub Pages.
 │   ├── index.html
 │   ├── services.css
 │   ├── services.js
-│   ├── contact/        # aldhahab.me/services/contact: client request form
+│   ├── contact/        # saldhahab.com/services/contact: client request form
 │   └── assets/         # logo + favicon
 ├── _brand/             # source logo / palette files (not published)
 ├── _documents/         # services catalog LaTeX + PDF (not published)
@@ -56,9 +56,9 @@ and is built from LaTeX:
 
 ```sh
 cd _documents
-tectonic aldhahab-services-catalog.tex        # https://tectonic-typesetting.github.io
+tectonic saldhahab-services-catalog.tex        # https://tectonic-typesetting.github.io
 # or, with TeX Live installed:
-latexmk -pdf aldhahab-services-catalog.tex && latexmk -c
+latexmk -pdf saldhahab-services-catalog.tex && latexmk -c
 ```
 
 Tectonic is a single download with no install; TeX Live on Ubuntu is
@@ -69,6 +69,6 @@ removed, update both `services/index.html` and the catalog.
 ## Contact form
 
 `services/contact/` posts to [FormSubmit](https://formsubmit.co), which emails each
-request to salwan.aldhahab@gmail.com (no account or server needed).
+request to contact@saldhahab.com (no account or server needed).
 The very first submission sends an activation email to that address; click
 **Activate Form** in it once, and every later request arrives directly.

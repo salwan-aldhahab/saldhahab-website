@@ -8,11 +8,11 @@ const statusEl = document.getElementById("form-status");
 const submitBtn = form.querySelector(".btn--submit");
 const submitLabel = submitBtn.querySelector(".btn__label");
 
-const ENDPOINT = "https://formsubmit.co/ajax/salwan.aldhahab@gmail.com";
+const ENDPOINT = "https://formsubmit.co/ajax/contact@saldhahab.com";
 
 // Confirmation email FormSubmit sends to the client after they submit.
 const AUTORESPONSE =
-  "Thanks for reaching out! I've received your project request and will email you within 1–2 business days to set up a time to talk. — Salwan Aldhahab, aldhahab.me/services";
+  "Thanks for reaching out! I've received your project request and will email you within 1–2 business days to set up a time to talk. — Salwan Aldhahab, saldhahab.com/services";
 
 const params = new URLSearchParams(window.location.search);
 
@@ -178,7 +178,7 @@ form.addEventListener("submit", async (event) => {
     statusEl.classList.add("is-error");
     statusEl.innerHTML =
       'Sorry, your message couldn’t be sent. Please try again, or email me directly at ' +
-      '<a href="mailto:salwan.aldhahab@gmail.com?subject=Services%20inquiry">salwan.aldhahab@gmail.com</a>.';
+      '<a href="mailto:contact@saldhahab.com?subject=Services%20inquiry">contact@saldhahab.com</a>.';
     setSending(false);
   }
 });

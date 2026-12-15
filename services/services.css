@@ -1,9 +1,9 @@
-/* Services page stylesheet — light, vibrant theme on the Aldhahab palette.
+/* Services page stylesheet — light, vibrant theme on the SAldhahab palette.
    Independent of the home page's styles.css. */
 
 :root {
-  /* Aldhahab brand palette */
-  --gold: #E6B830;          /* 01 Aldhahab Gold */
+  /* SAldhahab brand palette */
+  --gold: #E6B830;          /* 01 SAldhahab Gold */
   --gold-light: #F4D068;    /* 02 Solar Amber */
   --gold-dark: #B8860B;     /* 03 Dark Brass */
   --cyan: #00E5FF;          /* 04 Cyber Cyan */
