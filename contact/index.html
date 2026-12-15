@@ -3,30 +3,30 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact — Salwan Aldhahab Services</title>
+  <title>Contact — Salwan Aldhahab</title>
   <meta name="description" content="Tell Salwan Aldhahab about your software, website, AI, IT, electronics or automotive electronics project and set up a time to talk.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/png" href="../assets/favicon.png" sizes="64x64">
-  <link rel="apple-touch-icon" href="../assets/logo-web.png">
+  <link rel="icon" type="image/png" href="../assets/brand/favicon.png" sizes="64x64">
+  <link rel="apple-touch-icon" href="../assets/brand/logo-web.png">
   <meta name="theme-color" content="#FFFFFF">
-  <link rel="stylesheet" href="../services.css">
+  <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
   <header class="page-header">
     <div class="nav-shell">
       <a class="logo" href="../">
-        <img src="../assets/logo-web.png" alt="Salwan Aldhahab SA logo">
+        <img src="../assets/brand/logo-web.png" alt="Salwan Aldhahab SA logo">
         <div class="logo__text">
           <span class="logo__name">Salwan Aldhahab</span>
           <span class="logo__subtitle">Software &amp; Electronics Developer</span>
         </div>
       </a>
-      <nav class="nav">
+      <nav class="nav" aria-label="Main">
         <a href="../">Home</a>
         <a href="../#services">Services</a>
-        <a href="../#process">How it works</a>
+        <a href="../about/">About me</a>
         <a href="./" aria-current="page">Contact</a>
       </nav>
     </div>
@@ -47,8 +47,8 @@
           <!-- FormSubmit settings -->
           <input type="hidden" name="_subject" value="New project request from saldhahab.com">
           <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_autoresponse" value="Thanks for reaching out! I&#39;ve received your project request and will email you within 1–2 business days to set up a time to talk. — Salwan Aldhahab, saldhahab.com/services">
-          <input type="hidden" name="_next" value="https://saldhahab.com/services/contact/?sent=1">
+          <input type="hidden" name="_autoresponse" value="Thanks for reaching out! I&#39;ve received your project request and will email you within 1–2 business days to set up a time to talk. — Salwan Aldhahab, saldhahab.com">
+          <input type="hidden" name="_next" value="https://saldhahab.com/contact/?sent=1">
           <input type="text" name="_honey" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
 
           <fieldset class="form-step">
@@ -140,7 +140,7 @@
           </span>
           <h2>Thanks, your message is on its way!</h2>
           <p>I’ll read it and email you back to set up a time to talk. If it’s urgent, you can also reach me at <a href="mailto:contact@saldhahab.com">contact@saldhahab.com</a>.</p>
-          <a href="../" class="btn btn--outline">Back to services</a>
+          <a href="../" class="btn btn--outline">Back to the home page</a>
         </div>
       </section>
 
@@ -169,11 +169,17 @@
   </main>
 
   <footer class="footer">
-    <img src="../assets/logo-web.png" alt="" aria-hidden="true">
-    <p>&copy; <span id="year"></span> Salwan Aldhahab. Built with HTML, CSS, and JavaScript.</p>
+    <img src="../assets/brand/logo-web.png" alt="" aria-hidden="true">
+    <nav class="footer__nav" aria-label="Footer">
+      <a href="../">Home</a>
+      <a href="../#services">Services</a>
+      <a href="../about/">About me</a>
+      <a href="./">Contact</a>
+    </nav>
+    <p>&copy; <span id="year"></span> Salwan Aldhahab</p>
   </footer>
 
-  <script src="../services.js" defer></script>
+  <script src="../assets/site.js" defer></script>
   <script src="contact.js" defer></script>
 </body>
 </html>

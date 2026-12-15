@@ -6,33 +6,36 @@
   <title>YUPlanner — Salwan Aldhahab</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/jpeg" href="../images/website-icon.jpeg" sizes="32x32">
-  <link rel="stylesheet" href="../styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../assets/brand/favicon.png" sizes="64x64">
+  <link rel="apple-touch-icon" href="../assets/brand/logo-web.png">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/project.css">
 </head>
 <body>
   <header class="page-header">
     <div class="nav-shell">
-      <div class="logo">
-        <img src="../images/profile.jpg" alt="Salwan Aldhahab headshot">
+      <a class="logo" href="../">
+        <img src="../assets/brand/logo-web.png" alt="Salwan Aldhahab SA logo">
         <div class="logo__text">
           <span class="logo__name">Salwan Aldhahab</span>
-          <span class="logo__subtitle">Hardware &amp; Software Engineer</span>
+          <span class="logo__subtitle">Software &amp; Electronics Developer</span>
         </div>
-      </div>
-      <nav class="nav">
-        <a href="../index.html#home">Home</a>
-        <a href="../index.html#about">About</a>
-        <a href="../index.html#projects">Projects</a>
-        <a href="../index.html#contact">Contact</a>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="../">Home</a>
+        <a href="../#services">Services</a>
+        <a href="../about/" aria-current="page">About me</a>
+        <a href="../contact/">Contact</a>
       </nav>
     </div>
   </header>
 
-  <div class="project-page">
+  <main class="project-page">
 
     <div class="project-hero">
-      <a href="../index.html#projects" class="back-link">← Back to projects</a>
+      <a href="../about/#projects" class="back-link">← All projects</a>
       <p class="eyebrow">Project 05 · Full-Stack Web App</p>
       <h1>YUPlanner</h1>
       <p class="lede">A full-stack academic-planning web app for York University students. A React single-page app talks to a Spring Boot REST API backed by MySQL, unifying course search, conflict-free scheduling, professor ratings, progress tracking and PDF export — with dedicated Student, Professor and Advisor roles.</p>
@@ -659,17 +662,24 @@ cd frontend/yuplanner &amp;&amp; npm install &amp;&amp; npm start</code></pre>
 
       <div class="project-links">
         <a href="#" class="btn" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-        <a href="https://www.youtube.com/watch?v=25Xqdr13NMs" class="btn btn--ghost" target="_blank" rel="noopener noreferrer">Sprint 1 Demo</a>
-        <a href="https://youtu.be/3GhPyGNPRdU" class="btn btn--ghost" target="_blank" rel="noopener noreferrer">Sprint 2 Demo</a>
+        <a href="https://www.youtube.com/watch?v=25Xqdr13NMs" class="btn btn--outline" target="_blank" rel="noopener noreferrer">Sprint 1 Demo</a>
+        <a href="https://youtu.be/3GhPyGNPRdU" class="btn btn--outline" target="_blank" rel="noopener noreferrer">Sprint 2 Demo</a>
       </div>
 
     </div>
-  </div>
+  </main>
 
   <footer class="footer">
-    <p>&copy; <span id="year"></span> Salwan Aldhahab. Built with HTML, CSS, and JavaScript.</p>
+    <img src="../assets/brand/logo-web.png" alt="" aria-hidden="true">
+    <nav class="footer__nav" aria-label="Footer">
+      <a href="../">Home</a>
+      <a href="../#services">Services</a>
+      <a href="../about/">About me</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+    <p>&copy; <span id="year"></span> Salwan Aldhahab</p>
   </footer>
 
-  <script src="../script.js" defer></script>
+  <script src="../assets/site.js" defer></script>
 </body>
 </html>

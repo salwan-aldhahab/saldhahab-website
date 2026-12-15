@@ -6,33 +6,36 @@
   <title>Pipelined RV32I RISC-V Core — Salwan Aldhahab</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/jpeg" href="../images/website-icon.jpeg" sizes="32x32">
-  <link rel="stylesheet" href="../styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../assets/brand/favicon.png" sizes="64x64">
+  <link rel="apple-touch-icon" href="../assets/brand/logo-web.png">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/project.css">
 </head>
 <body>
   <header class="page-header">
     <div class="nav-shell">
-      <div class="logo">
-        <img src="../images/profile.jpg" alt="Salwan Aldhahab headshot">
+      <a class="logo" href="../">
+        <img src="../assets/brand/logo-web.png" alt="Salwan Aldhahab SA logo">
         <div class="logo__text">
           <span class="logo__name">Salwan Aldhahab</span>
-          <span class="logo__subtitle">Hardware &amp; Software Engineer</span>
+          <span class="logo__subtitle">Software &amp; Electronics Developer</span>
         </div>
-      </div>
-      <nav class="nav">
-        <a href="../index.html#home">Home</a>
-        <a href="../index.html#about">About</a>
-        <a href="../index.html#projects">Projects</a>
-        <a href="../index.html#contact">Contact</a>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="../">Home</a>
+        <a href="../#services">Services</a>
+        <a href="../about/" aria-current="page">About me</a>
+        <a href="../contact/">Contact</a>
       </nav>
     </div>
   </header>
 
-  <div class="project-page">
+  <main class="project-page">
 
     <div class="project-hero">
-      <a href="../index.html#projects" class="back-link">← Back to projects</a>
+      <a href="../about/#projects" class="back-link">← All projects</a>
       <p class="eyebrow">Project 03 · Computer Architecture</p>
       <h1>Pipelined RV32I RISC-V Core</h1>
       <p class="lede">A fully-pipelined, five-stage, in-order RV32I RISC-V core written in SystemVerilog. A dedicated hazard unit sustains near one-instruction-per-cycle throughput through data forwarding, load–use and write–decode stalls, and control-flow flushes — verified end-to-end against the full rv32-bmarks suite.</p>
@@ -65,7 +68,7 @@
       <!-- System Overview -->
       <div>
         <h2>System Overview</h2>
-        <p>This is the culmination (PD5) of an incremental course project that builds a RISC-V processor across successive deliverables. It reuses the datapath blocks proven in the single-cycle design and transforms them into a genuine five-stage pipeline. The essential new engineering is not the arithmetic or decoding — those are inherited — but the machinery that makes a pipeline behave correctly under hazards: the pipeline registers that decouple the stages, the forwarding network that resolves most data dependencies with no penalty, the stall logic for the dependencies forwarding cannot cover, and the flush logic that discards wrongly-fetched instructions after control-flow changes.</p>
+        <p>This is the culmination (PD5) of an incremental course project that builds a RISC-V processor across successive deliverables. It reuses the datapath blocks proven in the single-cycle design and transforms them into a genuine five-stage pipeline. The essential new work is not the arithmetic or decoding — those are inherited — but the machinery that makes a pipeline behave correctly under hazards: the pipeline registers that decouple the stages, the forwarding network that resolves most data dependencies with no penalty, the stall logic for the dependencies forwarding cannot cover, and the flush logic that discards wrongly-fetched instructions after control-flow changes.</p>
         <p>Three classes of hazard can corrupt results in a pipeline. <strong>Structural</strong> hazards are avoided by design (separate instruction/data memory ports, and a register file that writes and reads in the same cycle). <strong>Data</strong> hazards are resolved by forwarding, with stalls for the rest. <strong>Control</strong> hazards are handled by fetching sequentially and flushing on taken branches and jumps.</p>
 
         <div class="metric-grid">
@@ -511,7 +514,7 @@
             <span><span class="pipe-chart__swatch" style="background:#F4D068"></span>EX</span>
             <span><span class="pipe-chart__swatch" style="background:#E6B830"></span>MEM</span>
             <span><span class="pipe-chart__swatch" style="background:#B8860B"></span>WB</span>
-            <span><span class="pipe-chart__swatch" style="background:repeating-linear-gradient(45deg,rgba(255,255,255,0.15),rgba(255,255,255,0.15) 3px,transparent 3px,transparent 6px)"></span>⊘ stall bubble</span>
+            <span><span class="pipe-chart__swatch" style="background:repeating-linear-gradient(45deg,rgba(23,34,55,0.2),rgba(23,34,55,0.2) 3px,transparent 3px,transparent 6px)"></span>⊘ stall bubble</span>
           </div>
         </div>
 
@@ -633,12 +636,19 @@ ret    <span class="tok-str">0x00008067</span>   <span class="tok-com">// functi
       </div>
 
     </div>
-  </div>
+  </main>
 
   <footer class="footer">
-    <p>&copy; <span id="year"></span> Salwan Aldhahab. Built with HTML, CSS, and JavaScript.</p>
+    <img src="../assets/brand/logo-web.png" alt="" aria-hidden="true">
+    <nav class="footer__nav" aria-label="Footer">
+      <a href="../">Home</a>
+      <a href="../#services">Services</a>
+      <a href="../about/">About me</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+    <p>&copy; <span id="year"></span> Salwan Aldhahab</p>
   </footer>
 
-  <script src="../script.js" defer></script>
+  <script src="../assets/site.js" defer></script>
 </body>
 </html>

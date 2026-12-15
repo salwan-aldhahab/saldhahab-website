@@ -12,7 +12,7 @@ const ENDPOINT = "https://formsubmit.co/ajax/contact@saldhahab.com";
 
 // Confirmation email FormSubmit sends to the client after they submit.
 const AUTORESPONSE =
-  "Thanks for reaching out! I've received your project request and will email you within 1–2 business days to set up a time to talk. — Salwan Aldhahab, saldhahab.com/services";
+  "Thanks for reaching out! I've received your project request and will email you within 1–2 business days to set up a time to talk. — Salwan Aldhahab, saldhahab.com";
 
 const params = new URLSearchParams(window.location.search);
 
@@ -28,7 +28,7 @@ if (params.get("sent") === "1") {
   showSuccess();
 }
 
-// Pre-select the service picked on the Services page (?service=03)
+// Pre-select the service picked on the home page (?service=03)
 const wanted = params.get("service");
 if (wanted) {
   const box = form.querySelector(`input[name="services"][data-id="${CSS.escape(wanted)}"]`);

@@ -6,33 +6,36 @@
   <title>32-bit ALU — RTL to GDSII — Salwan Aldhahab</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/jpeg" href="../images/website-icon.jpeg" sizes="32x32">
-  <link rel="stylesheet" href="../styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../assets/brand/favicon.png" sizes="64x64">
+  <link rel="apple-touch-icon" href="../assets/brand/logo-web.png">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/project.css">
 </head>
 <body>
   <header class="page-header">
     <div class="nav-shell">
-      <div class="logo">
-        <img src="../images/profile.jpg" alt="Salwan Aldhahab headshot">
+      <a class="logo" href="../">
+        <img src="../assets/brand/logo-web.png" alt="Salwan Aldhahab SA logo">
         <div class="logo__text">
           <span class="logo__name">Salwan Aldhahab</span>
-          <span class="logo__subtitle">Hardware &amp; Software Engineer</span>
+          <span class="logo__subtitle">Software &amp; Electronics Developer</span>
         </div>
-      </div>
-      <nav class="nav">
-        <a href="../index.html#home">Home</a>
-        <a href="../index.html#about">About</a>
-        <a href="../index.html#projects">Projects</a>
-        <a href="../index.html#contact">Contact</a>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="../">Home</a>
+        <a href="../#services">Services</a>
+        <a href="../about/" aria-current="page">About me</a>
+        <a href="../contact/">Contact</a>
       </nav>
     </div>
   </header>
 
-  <div class="project-page">
+  <main class="project-page">
 
     <div class="project-hero">
-      <a href="../index.html#projects" class="back-link">← Back to projects</a>
+      <a href="../about/#projects" class="back-link">← All projects</a>
       <p class="eyebrow">Project 04 · Digital VLSI / ASIC</p>
       <h1>32-bit ALU — RTL to GDSII</h1>
       <p class="lede">A complete Cadence ASIC implementation of a 32-bit Arithmetic-Logic Unit on the GPDK045 45 nm CMOS process — from Verilog RTL through simulation, synthesis, place-and-route, physical signoff and GDSII export, to full-chip pad-frame integration. Built on a bit-slice architecture: one verified 1-bit slice tiled 32 times through a ripple carry.</p>
@@ -44,7 +47,7 @@
         <li>Innovus</li>
         <li>Virtuoso</li>
       </ul>
-      <p class="eyebrow">EECS 4612 · Digital VLSI · Lassonde School of Engineering, York University</p>
+      <p class="eyebrow">EECS 4612 · Digital VLSI · York University</p>
     </div>
 
     <!-- Animated RTL-to-GDS flow hero -->
@@ -233,7 +236,7 @@
         </div>
 
         <div class="project-figure">
-          <img src="../images/alu-rtl-to-gds/fig05_alu1_synth.png" alt="Genus technology-mapped gate-level netlist of the 1-bit ALU slice">
+          <img src="../assets/images/alu-rtl-to-gds/fig05_alu1_synth.png" alt="Genus technology-mapped gate-level netlist of the 1-bit ALU slice">
           <figcaption>Genus synthesis of the 1-bit slice — the elaborated, technology-mapped gate-level netlist (8 std cells).</figcaption>
         </div>
 
@@ -346,11 +349,11 @@
 
         <div class="fig-row fig-row--col">
           <figure class="project-figure">
-            <img src="../images/alu-rtl-to-gds/fig13_hier_synth.png" alt="Genus synthesis schematic of the 32-bit hierarchical ALU">
+            <img src="../assets/images/alu-rtl-to-gds/fig13_hier_synth.png" alt="Genus synthesis schematic of the 32-bit hierarchical ALU">
             <figcaption>Genus synthesis of the 32-bit hierarchical core — 367 leaf cells across 32 slice modules.</figcaption>
           </figure>
           <figure class="project-figure project-figure--sm">
-            <img src="../images/alu-rtl-to-gds/fig14_hier_area.png" alt="Genus area report for the 32-bit hierarchical ALU">
+            <img src="../assets/images/alu-rtl-to-gds/fig14_hier_area.png" alt="Genus area report for the 32-bit hierarchical ALU">
             <figcaption>Genus area report — 32 ADDFX1 full adders form the arithmetic backbone.</figcaption>
           </figure>
         </div>
@@ -371,7 +374,7 @@
         <p><strong>Area:</strong> the hierarchical core is 34.4% smaller thanks to operand-mux reuse of a single adder per slice. <strong>Speed:</strong> the two are effectively tied (9.72 vs 9.83 ns) — both limited by a 32-stage ripple-carry chain that dominates the critical path (≈186 ps per adder stage). <strong>Power:</strong> the behavioural design draws marginally less total power because its redundant adders are not all active for a given operation, a small effect that does not offset the area gap.</p>
 
         <div class="project-figure">
-          <img src="../images/alu-rtl-to-gds/fig11_alu1_timing.png" alt="Genus timing report showing the critical path through the arithmetic mux and full adder">
+          <img src="../assets/images/alu-rtl-to-gds/fig11_alu1_timing.png" alt="Genus timing report showing the critical path through the arithmetic mux and full adder">
           <figcaption>Genus timing report — the critical path traverses the arithmetic mux and full adder; at the 32-bit level it becomes the 32-stage ripple-carry chain.</figcaption>
         </div>
 
@@ -395,7 +398,7 @@
         <p>The synthesised netlist is imported into Innovus, floorplanned, and given power rails (VDD/VSS), placement and routing. The 32-bit hierarchical core places into a die of roughly 50.8 × 44.5 µm, with the ripple-carry adder chain forming the dominant routed path.</p>
 
         <div class="project-figure">
-          <img src="../images/alu-rtl-to-gds/fig16_hier_pnr.png" alt="Innovus place-and-route of the 32-bit hierarchical ALU">
+          <img src="../assets/images/alu-rtl-to-gds/fig16_hier_pnr.png" alt="Innovus place-and-route of the 32-bit hierarchical ALU">
           <figcaption>Innovus place-and-route of the 32-bit hierarchical core — power rails, standard-cell rows and the ripple-carry routing across a die of roughly 50.8 × 44.5 µm.</figcaption>
         </div>
       </div>
@@ -418,11 +421,11 @@
 
         <div class="fig-row">
           <figure class="project-figure">
-            <img src="../images/alu-rtl-to-gds/fig17_hier_drc.png" alt="Innovus design-rule check result for the 32-bit hierarchical ALU">
+            <img src="../assets/images/alu-rtl-to-gds/fig17_hier_drc.png" alt="Innovus design-rule check result for the 32-bit hierarchical ALU">
             <figcaption>DRC signoff — 0 violations.</figcaption>
           </figure>
           <figure class="project-figure">
-            <img src="../images/alu-rtl-to-gds/fig18_hier_conn.png" alt="Innovus connectivity verification for the 32-bit hierarchical ALU">
+            <img src="../assets/images/alu-rtl-to-gds/fig18_hier_conn.png" alt="Innovus connectivity verification for the 32-bit hierarchical ALU">
             <figcaption>Connectivity check — no problems or warnings.</figcaption>
           </figure>
         </div>
@@ -435,11 +438,11 @@
 
         <div class="fig-row">
           <figure class="project-figure">
-            <img src="../images/alu-rtl-to-gds/fig04_alu1_sim.png" alt="1-bit ALU testbench simulation waveform in Xcelium SimVision">
+            <img src="../assets/images/alu-rtl-to-gds/fig04_alu1_sim.png" alt="1-bit ALU testbench simulation waveform in Xcelium SimVision">
             <figcaption>1-bit ALU waveform — arithmetic, logic and shift operations of the functional table.</figcaption>
           </figure>
           <figure class="project-figure">
-            <img src="../images/alu-rtl-to-gds/fig12_hier_sim.png" alt="32-bit hierarchical ALU simulation waveform">
+            <img src="../assets/images/alu-rtl-to-gds/fig12_hier_sim.png" alt="32-bit hierarchical ALU simulation waveform">
             <figcaption>32-bit hierarchical ALU — wide-operand simulation across all operation classes.</figcaption>
           </figure>
         </div>
@@ -488,11 +491,11 @@ $finish;</code></pre>
 
         <div class="fig-row">
           <figure class="project-figure">
-            <img src="../images/alu-rtl-to-gds/fig26_chip_padframe.png" alt="Virtuoso assembly of the hierarchical 32-bit ALU into the pad frame">
+            <img src="../assets/images/alu-rtl-to-gds/fig26_chip_padframe.png" alt="Virtuoso assembly of the hierarchical 32-bit ALU into the pad frame">
             <figcaption>Virtuoso full-chip assembly — core inside the pad frame; green/pink traces are the completed core-to-pad connections.</figcaption>
           </figure>
           <figure class="project-figure">
-            <img src="../images/alu-rtl-to-gds/fig27_chip_pindiagram.png" alt="Chip pin and bond diagram for the 32-bit ALU">
+            <img src="../assets/images/alu-rtl-to-gds/fig27_chip_pindiagram.png" alt="Chip pin and bond diagram for the 32-bit ALU">
             <figcaption>Corresponding chip pin / bond diagram.</figcaption>
           </figure>
         </div>
@@ -552,12 +555,19 @@ $finish;</code></pre>
       </div>
 
     </div>
-  </div>
+  </main>
 
   <footer class="footer">
-    <p>&copy; <span id="year"></span> Salwan Aldhahab. Built with HTML, CSS, and JavaScript.</p>
+    <img src="../assets/brand/logo-web.png" alt="" aria-hidden="true">
+    <nav class="footer__nav" aria-label="Footer">
+      <a href="../">Home</a>
+      <a href="../#services">Services</a>
+      <a href="../about/">About me</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+    <p>&copy; <span id="year"></span> Salwan Aldhahab</p>
   </footer>
 
-  <script src="../script.js" defer></script>
+  <script src="../assets/site.js" defer></script>
 </body>
 </html>
